@@ -76340,6 +76340,30 @@
       "notes": "",
       "id": 235,
       "created_at": "2026-10-31T15:39:58.342Z"
+    },
+    {
+      "name": "ام عبدو حميده  555",
+      "phone": "",
+      "address": "دمو",
+      "notes": "",
+      "id": 236,
+      "created_at": "2026-11-26T18:40:42.447Z"
+    },
+    {
+      "name": "اخت محمود الصعيدي",
+      "phone": "",
+      "address": "",
+      "notes": "",
+      "id": 237,
+      "created_at": "2026-11-27T08:39:23.899Z"
+    },
+    {
+      "name": "محمد سلامه",
+      "phone": "",
+      "address": "دمو",
+      "notes": "",
+      "id": 238,
+      "created_at": "2026-11-28T15:45:56.032Z"
     }
   ],
   "installments": [
@@ -84064,6 +84088,116 @@
       "remaining": 1000,
       "id": 1058,
       "created_at": "2026-11-25T13:21:05.056Z"
+    },
+    {
+      "customer_id": 37,
+      "total_amount": 250,
+      "down_payment": 0,
+      "description": "ن",
+      "date": "2026-11-26",
+      "remaining": 250,
+      "id": 1059,
+      "created_at": "2026-11-26T13:59:13.274Z"
+    },
+    {
+      "customer_id": 218,
+      "total_amount": 325,
+      "down_payment": 0,
+      "description": "1",
+      "date": "2026-11-26",
+      "remaining": 325,
+      "id": 1060,
+      "created_at": "2026-11-26T18:33:41.633Z"
+    },
+    {
+      "customer_id": 236,
+      "total_amount": 8740,
+      "down_payment": 5000,
+      "description": "علف",
+      "date": "2026-11-26",
+      "remaining": 3740,
+      "id": 1061,
+      "created_at": "2026-11-26T18:43:35.463Z"
+    },
+    {
+      "customer_id": 237,
+      "total_amount": 1050,
+      "down_payment": 0,
+      "description": "2بلته حاجه سقعه2لتر+20جبنه عبور",
+      "date": "2026-11-27",
+      "remaining": 1050,
+      "id": 1062,
+      "created_at": "2026-11-27T08:40:44.617Z"
+    },
+    {
+      "customer_id": 116,
+      "total_amount": 620,
+      "down_payment": 0,
+      "description": "ا",
+      "date": "2026-11-27",
+      "remaining": 620,
+      "id": 1063,
+      "created_at": "2026-11-27T11:52:22.294Z"
+    },
+    {
+      "customer_id": 111,
+      "total_amount": 2585,
+      "down_payment": 0,
+      "description": "ا",
+      "date": "2026-11-27",
+      "remaining": 2585,
+      "id": 1064,
+      "created_at": "2026-11-27T15:45:09.205Z"
+    },
+    {
+      "customer_id": 111,
+      "total_amount": 125,
+      "down_payment": 0,
+      "description": "1",
+      "date": "2026-11-27",
+      "remaining": 125,
+      "id": 1065,
+      "created_at": "2026-11-27T15:47:57.939Z"
+    },
+    {
+      "customer_id": 68,
+      "total_amount": 142,
+      "down_payment": 0,
+      "description": "ن",
+      "date": "2026-11-27",
+      "remaining": 142,
+      "id": 1066,
+      "created_at": "2026-11-27T17:02:23.820Z"
+    },
+    {
+      "customer_id": 91,
+      "total_amount": 1880,
+      "down_payment": 0,
+      "description": "ك",
+      "date": "2026-11-28",
+      "remaining": 1880,
+      "id": 1067,
+      "created_at": "2026-11-28T09:32:25.714Z"
+    },
+    {
+      "customer_id": 238,
+      "total_amount": 400,
+      "down_payment": 0,
+      "description": "ل",
+      "date": "2026-11-28",
+      "remaining": 400,
+      "id": 1068,
+      "created_at": "2026-11-28T15:46:11.773Z"
+    },
+    {
+      "customer_id": 237,
+      "total_amount": 550,
+      "down_payment": 0,
+      "description": "و",
+      "date": "2026-11-29",
+      "remaining": 550,
+      "id": 1069,
+      "created_at": "2026-11-29T14:02:17.649Z"
     }
   ],
   "inst_payments": [
@@ -89309,6 +89443,90 @@
       "note": "",
       "id": 798,
       "date": "2026-11-25T18:06:45.334Z"
+    },
+    {
+      "customer_id": 65,
+      "amount": 10000,
+      "note": "",
+      "id": 799,
+      "date": "2026-11-26T17:18:32.860Z"
+    },
+    {
+      "customer_id": 218,
+      "amount": 1000,
+      "note": "",
+      "id": 800,
+      "date": "2026-11-26T18:34:45.080Z"
+    },
+    {
+      "customer_id": 218,
+      "amount": 810,
+      "note": "",
+      "id": 801,
+      "date": "2026-11-26T18:36:02.632Z"
+    },
+    {
+      "installment_id": 1061,
+      "amount": 5000,
+      "note": "دفعة مقدمة",
+      "id": 802,
+      "date": "2026-11-26T18:43:35.466Z"
+    },
+    {
+      "customer_id": 227,
+      "amount": 1000,
+      "note": "",
+      "id": 803,
+      "date": "2026-11-27T12:12:35.668Z"
+    },
+    {
+      "customer_id": 111,
+      "amount": 1309,
+      "note": "",
+      "id": 804,
+      "date": "2026-11-27T15:19:57.064Z"
+    },
+    {
+      "customer_id": 236,
+      "amount": 210,
+      "note": "",
+      "id": 805,
+      "date": "2026-11-27T17:40:19.013Z"
+    },
+    {
+      "customer_id": 91,
+      "amount": 1650,
+      "note": "",
+      "id": 806,
+      "date": "2026-11-28T09:24:15.959Z"
+    },
+    {
+      "customer_id": 232,
+      "amount": 405,
+      "note": "سداد",
+      "id": 807,
+      "date": "2026-11-28T09:47:49.512Z"
+    },
+    {
+      "customer_id": 232,
+      "amount": 80,
+      "note": "سداد",
+      "id": 808,
+      "date": "2026-11-28T09:49:01.893Z"
+    },
+    {
+      "customer_id": 237,
+      "amount": 1050,
+      "note": "",
+      "id": 809,
+      "date": "2026-11-29T13:53:29.324Z"
+    },
+    {
+      "customer_id": 67,
+      "amount": 2500,
+      "note": "",
+      "id": 810,
+      "date": "2026-11-29T15:28:47.838Z"
     }
   ],
   "creditors": [
@@ -90405,6 +90623,26 @@
       "remaining": 5650,
       "id": 201,
       "created_at": "2026-11-20T08:48:37.718Z"
+    },
+    {
+      "creditor_id": 32,
+      "total_amount": 5650,
+      "down_payment": 0,
+      "description": "ع",
+      "date": "2026-11-29",
+      "remaining": 5650,
+      "id": 202,
+      "created_at": "2026-11-29T12:19:09.758Z"
+    },
+    {
+      "creditor_id": 32,
+      "total_amount": 6045,
+      "down_payment": 0,
+      "description": "ع",
+      "date": "2026-11-29",
+      "remaining": 6045,
+      "id": 203,
+      "created_at": "2026-11-29T12:19:23.598Z"
     }
   ],
   "debt_payments": [
@@ -92161,6 +92399,27 @@
       "note": "",
       "id": 354,
       "date": "2026-11-19T10:40:14.726Z"
+    },
+    {
+      "creditor_id": 32,
+      "amount": 5000,
+      "note": "",
+      "id": 355,
+      "date": "2026-11-28T13:35:39.081Z"
+    },
+    {
+      "creditor_id": 32,
+      "amount": 5000,
+      "note": "",
+      "id": 356,
+      "date": "2026-11-29T12:17:54.681Z"
+    },
+    {
+      "creditor_id": 31,
+      "amount": 5000,
+      "note": "",
+      "id": 357,
+      "date": "2026-11-29T18:22:51.503Z"
     }
   ],
   "treasury": [
@@ -108655,6 +108914,125 @@
       "note": "سداد دفعة - رمضان عم عبد الله فرحات",
       "id": 2356,
       "date": "2026-11-25T18:06:45.337Z"
+    },
+    {
+      "type": "in",
+      "amount": 10000,
+      "note": "سداد دفعة - احمد فواد ",
+      "id": 2357,
+      "date": "2026-11-26T17:18:32.864Z"
+    },
+    {
+      "type": "in",
+      "amount": 1000,
+      "note": "سداد دفعة - ام عبدو التوني مرات محمود خالد",
+      "id": 2358,
+      "date": "2026-11-26T18:34:45.083Z"
+    },
+    {
+      "type": "in",
+      "amount": 810,
+      "note": "سداد دفعة - ام عبدو التوني مرات محمود خالد",
+      "id": 2359,
+      "date": "2026-11-26T18:36:02.636Z"
+    },
+    {
+      "type": "in",
+      "amount": 5000,
+      "note": "مقدم قسط - ام عبدو حميده  555",
+      "id": 2360,
+      "date": "2026-11-26T18:43:35.470Z"
+    },
+    {
+      "type": "out",
+      "amount": 10000,
+      "note": "سداد دين - احمد ربيع ",
+      "id": 2361,
+      "date": "2026-11-26T19:05:41.682Z"
+    },
+    {
+      "type": "in",
+      "amount": 1000,
+      "note": "سداد دفعة - توبه سنوس",
+      "id": 2362,
+      "date": "2026-11-27T12:12:35.673Z"
+    },
+    {
+      "type": "in",
+      "amount": 1309,
+      "note": "سداد دفعة - ام محمد سعيد سعد ",
+      "id": 2363,
+      "date": "2026-11-27T15:19:57.069Z"
+    },
+    {
+      "type": "in",
+      "amount": 210,
+      "note": "سداد دفعة - ام عبدو حميده  555",
+      "id": 2364,
+      "date": "2026-11-27T17:40:19.016Z"
+    },
+    {
+      "type": "in",
+      "amount": 1650,
+      "note": "سداد دفعة - ام محمد اسماعيل ",
+      "id": 2365,
+      "date": "2026-11-28T09:24:15.964Z"
+    },
+    {
+      "type": "in",
+      "amount": 405,
+      "note": "سداد دفعة - سيدكشرى",
+      "id": 2366,
+      "date": "2026-11-28T09:47:49.515Z"
+    },
+    {
+      "type": "in",
+      "amount": 80,
+      "note": "سداد دفعة - سيدكشرى",
+      "id": 2367,
+      "date": "2026-11-28T09:49:01.895Z"
+    },
+    {
+      "id": 2368,
+      "type": "in",
+      "amount": 10000,
+      "note": "إلغاء سداد دين - ",
+      "date": "2026-11-28T13:35:24.990Z"
+    },
+    {
+      "type": "out",
+      "amount": 5000,
+      "note": "سداد دين - احمد ربيع ",
+      "id": 2369,
+      "date": "2026-11-28T13:35:39.083Z"
+    },
+    {
+      "type": "out",
+      "amount": 5000,
+      "note": "سداد دين - احمد ربيع ",
+      "id": 2370,
+      "date": "2026-11-29T12:17:54.684Z"
+    },
+    {
+      "type": "in",
+      "amount": 1050,
+      "note": "سداد دفعة - اخت محمود الصعيدي",
+      "id": 2371,
+      "date": "2026-11-29T13:53:29.327Z"
+    },
+    {
+      "type": "in",
+      "amount": 2500,
+      "note": "سداد دفعة - عبدالله فرحات محل",
+      "id": 2372,
+      "date": "2026-11-29T15:28:47.842Z"
+    },
+    {
+      "type": "out",
+      "amount": 5000,
+      "note": "سداد دين - محمد ",
+      "id": 2373,
+      "date": "2026-11-29T18:22:51.505Z"
     }
   ],
   "expenses": [
@@ -110094,6 +110472,42 @@
       "username": "امير",
       "id": 214,
       "opened_at": "2026-11-26T10:24:47.592Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 215,
+      "opened_at": "2026-11-26T13:02:21.882Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 216,
+      "opened_at": "2026-11-26T13:28:14.567Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 217,
+      "opened_at": "2026-11-26T15:02:18.520Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 218,
+      "opened_at": "2026-11-27T08:38:58.347Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 219,
+      "opened_at": "2026-11-28T09:20:17.757Z",
+      "closed_at": null
+    },
+    {
+      "username": "امير",
+      "id": 220,
+      "opened_at": "2026-11-29T06:47:59.232Z",
       "closed_at": null
     }
   ],
