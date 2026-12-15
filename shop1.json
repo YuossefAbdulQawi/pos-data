@@ -84576,6 +84576,26 @@
       "remaining": 40,
       "id": 1106,
       "created_at": "2026-12-14T16:50:00.842Z"
+    },
+    {
+      "customer_id": 91,
+      "total_amount": 1435,
+      "down_payment": 0,
+      "description": "م",
+      "date": "2026-12-14",
+      "remaining": 1435,
+      "id": 1107,
+      "created_at": "2026-12-15T10:15:19.342Z"
+    },
+    {
+      "customer_id": 239,
+      "total_amount": 220,
+      "down_payment": 0,
+      "description": "كك",
+      "date": "2026-12-14",
+      "remaining": 220,
+      "id": 1108,
+      "created_at": "2026-12-15T12:00:13.897Z"
     }
   ],
   "inst_payments": [
@@ -90262,6 +90282,20 @@
       "note": "",
       "id": 862,
       "date": "2026-12-14T18:07:47.672Z"
+    },
+    {
+      "customer_id": 91,
+      "amount": 1050,
+      "note": "",
+      "id": 863,
+      "date": "2026-12-15T09:56:35.716Z"
+    },
+    {
+      "customer_id": 239,
+      "amount": 405,
+      "note": "",
+      "id": 864,
+      "date": "2026-12-15T11:55:17.370Z"
     }
   ],
   "creditors": [
@@ -91468,6 +91502,16 @@
       "remaining": 3800,
       "id": 212,
       "created_at": "2026-12-13T16:55:08.469Z"
+    },
+    {
+      "creditor_id": 2,
+      "total_amount": 12000,
+      "down_payment": 0,
+      "description": "م",
+      "date": "2026-12-14",
+      "remaining": 12000,
+      "id": 213,
+      "created_at": "2026-12-15T12:50:53.161Z"
     }
   ],
   "debt_payments": [
@@ -110495,6 +110539,34 @@
       "note": "سداد دفعة - محمد علاء ",
       "id": 2449,
       "date": "2026-12-14T18:07:47.678Z"
+    },
+    {
+      "type": "in",
+      "amount": 1050,
+      "note": "سداد دفعة - ام محمد اسماعيل ",
+      "id": 2450,
+      "date": "2026-12-15T09:56:35.720Z"
+    },
+    {
+      "type": "in",
+      "amount": 305,
+      "note": "سداد دفعة - هدا محمد سنوسي",
+      "id": 2451,
+      "date": "2026-12-15T11:54:56.977Z"
+    },
+    {
+      "type": "out",
+      "amount": 305,
+      "note": "إلغاء دفعة محصلة (حذف) - هدا محمد سنوسي",
+      "id": 2452,
+      "date": "2026-12-15T11:55:08.016Z"
+    },
+    {
+      "type": "in",
+      "amount": 405,
+      "note": "سداد دفعة - هدا محمد سنوسي",
+      "id": 2453,
+      "date": "2026-12-15T11:55:17.375Z"
     }
   ],
   "expenses": [
