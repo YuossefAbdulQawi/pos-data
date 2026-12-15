@@ -91512,6 +91512,16 @@
       "remaining": 12000,
       "id": 213,
       "created_at": "2026-12-15T12:50:53.161Z"
+    },
+    {
+      "creditor_id": 32,
+      "total_amount": 16100,
+      "down_payment": 0,
+      "description": "م",
+      "date": "2026-12-14",
+      "remaining": 16100,
+      "id": 214,
+      "created_at": "2026-12-15T13:13:01.495Z"
     }
   ],
   "debt_payments": [
