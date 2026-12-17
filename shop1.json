@@ -84654,6 +84654,16 @@
       "remaining": 50,
       "id": 1113,
       "created_at": "2026-12-16T18:04:59.657Z"
+    },
+    {
+      "customer_id": 228,
+      "total_amount": 600,
+      "down_payment": 0,
+      "description": "م",
+      "date": "2026-12-14",
+      "remaining": 600,
+      "id": 1114,
+      "created_at": "2026-12-17T10:39:44.852Z"
     }
   ],
   "inst_payments": [
