@@ -84910,6 +84910,16 @@
       "remaining": 280,
       "id": 1137,
       "created_at": "2026-12-24T16:48:56.565Z"
+    },
+    {
+      "customer_id": 237,
+      "total_amount": 900,
+      "down_payment": 0,
+      "description": "ل",
+      "date": "2026-12-22",
+      "remaining": 900,
+      "id": 1138,
+      "created_at": "2026-12-25T18:10:41.388Z"
     }
   ],
   "inst_payments": [
