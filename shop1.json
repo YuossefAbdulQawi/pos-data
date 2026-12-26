@@ -1715,7 +1715,7 @@
       "brand_id": null,
       "buy_price": 93.5,
       "sell_price": 100,
-      "stock": 20,
+      "stock": 0,
       "min_stock": 1,
       "expiry_date": "",
       "unit": "شكارة",
