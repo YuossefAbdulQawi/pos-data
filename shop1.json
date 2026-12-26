@@ -4184,7 +4184,7 @@
       "brand_id": null,
       "buy_price": 82,
       "sell_price": 90,
-      "stock": 17,
+      "stock": 0,
       "min_stock": 1,
       "expiry_date": "",
       "unit": "قطعة",
@@ -4193,7 +4193,8 @@
       "icon": "📦",
       "pos_type": "main",
       "id": 287,
-      "created_at": "2026-06-02T12:22:58.056Z"
+      "created_at": "2026-06-02T12:22:58.056Z",
+      "image": ""
     },
     {
       "name": "لوليتا",
