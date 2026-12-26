@@ -1072,24 +1072,6 @@
       "pos_type": "main"
     },
     {
-      "name": "كركريه اصيل فتله",
-      "barcode": "6224007885376",
-      "department_id": null,
-      "buy_price": 15.5,
-      "sell_price": 20,
-      "stock": 22,
-      "min_stock": 10,
-      "unit": "علبة",
-      "icon": "📦",
-      "weight": "",
-      "description": "",
-      "expiry_date": "",
-      "sub_department_id": null,
-      "brand_id": null,
-      "id": 74,
-      "created_at": "2026-05-05T16:51:54.863Z"
-    },
-    {
       "name": "كركريه لايف",
       "barcode": "",
       "department_id": null,
