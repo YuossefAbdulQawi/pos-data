@@ -2798,9 +2798,9 @@
       "department_id": null,
       "sub_department_id": null,
       "brand_id": null,
-      "buy_price": 68,
-      "sell_price": 75,
-      "stock": 6,
+      "buy_price": 75,
+      "sell_price": 80,
+      "stock": 84,
       "min_stock": 10,
       "expiry_date": "",
       "unit": "علبة",
@@ -2808,7 +2808,9 @@
       "description": "",
       "icon": "📦",
       "id": 211,
-      "created_at": "2026-05-13T18:54:39.041Z"
+      "created_at": "2026-05-13T18:54:39.041Z",
+      "image": "",
+      "pos_type": "main"
     },
     {
       "name": "لبان اورنج ",
