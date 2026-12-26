@@ -1593,7 +1593,7 @@
       "department_id": null,
       "buy_price": 204,
       "sell_price": 205,
-      "stock": 12,
+      "stock": 0,
       "min_stock": 10,
       "unit": "قطعة",
       "icon": "📦",
