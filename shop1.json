@@ -1255,9 +1255,9 @@
       "department_id": 1,
       "sub_department_id": null,
       "brand_id": null,
-      "buy_price": 600,
-      "sell_price": 600,
-      "stock": 0,
+      "buy_price": 644,
+      "sell_price": 660,
+      "stock": 25,
       "min_stock": 2,
       "expiry_date": "",
       "unit": "شكارة",
@@ -5423,7 +5423,7 @@
       "brand_id": null,
       "buy_price": 600,
       "sell_price": 620,
-      "stock": 20,
+      "stock": 0,
       "min_stock": 5,
       "expiry_date": "",
       "unit": "كرتونة",
@@ -90630,6 +90630,13 @@
       "note": "",
       "id": 896,
       "date": "2026-12-26T10:40:37.270Z"
+    },
+    {
+      "customer_id": 198,
+      "amount": 3000,
+      "note": "",
+      "id": 897,
+      "date": "2026-12-26T12:55:42.822Z"
     }
   ],
   "creditors": [
@@ -111254,6 +111261,13 @@
       "note": "سداد دفعة - شعبان مطعم ",
       "id": 2497,
       "date": "2026-12-26T10:40:37.274Z"
+    },
+    {
+      "type": "in",
+      "amount": 3000,
+      "note": "سداد دفعة - رمضان غز اوى",
+      "id": 2498,
+      "date": "2026-12-26T12:55:42.825Z"
     }
   ],
   "expenses": [
