@@ -2552,24 +2552,6 @@
       "created_at": "2026-05-11T15:16:00.230Z"
     },
     {
-      "name": "زيت سولينا 600م",
-      "barcode": "",
-      "department_id": null,
-      "sub_department_id": null,
-      "brand_id": null,
-      "buy_price": 615,
-      "sell_price": 625,
-      "stock": 0,
-      "min_stock": 1,
-      "expiry_date": "",
-      "unit": "قطعة",
-      "weight": "",
-      "description": "",
-      "icon": "📦",
-      "id": 183,
-      "created_at": "2026-05-11T17:33:12.317Z"
-    },
-    {
       "name": "فول تدميس",
       "barcode": "",
       "department_id": null,
