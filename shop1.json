@@ -384,9 +384,9 @@
       "name": "مناديل سحب",
       "barcode": "6223001240785",
       "department_id": null,
-      "buy_price": 24.5,
-      "sell_price": 30,
-      "stock": 6,
+      "buy_price": 13,
+      "sell_price": 15,
+      "stock": 62,
       "min_stock": 5,
       "unit": "قطعة",
       "icon": "📦",
@@ -397,7 +397,8 @@
       "brand_id": null,
       "id": 26,
       "created_at": "2026-05-05T15:14:32.727Z",
-      "pos_type": "main"
+      "pos_type": "main",
+      "image": ""
     },
     {
       "name": "صلصه ظرف مورنا",
@@ -514,9 +515,9 @@
       "name": "ينسون الاصيل",
       "barcode": "6224007885406",
       "department_id": null,
-      "buy_price": 270,
-      "sell_price": 273,
-      "stock": 0,
+      "buy_price": 18,
+      "sell_price": 20,
+      "stock": 120,
       "min_stock": 10,
       "unit": "كرتونة",
       "icon": "📦",
@@ -527,7 +528,8 @@
       "brand_id": null,
       "id": 42,
       "created_at": "2026-05-05T15:49:40.974Z",
-      "pos_type": "main"
+      "pos_type": "main",
+      "image": ""
     },
     {
       "name": "كاستر ظرف",
