@@ -1553,7 +1553,7 @@
       "department_id": null,
       "buy_price": 24.75,
       "sell_price": 26,
-      "stock": 30,
+      "stock": 0,
       "min_stock": 10,
       "unit": "كيلو",
       "icon": "📦",
