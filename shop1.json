@@ -1573,7 +1573,7 @@
       "department_id": null,
       "buy_price": 123,
       "sell_price": 130,
-      "stock": 12,
+      "stock": 0,
       "min_stock": 10,
       "unit": "شكارة",
       "icon": "📦",
