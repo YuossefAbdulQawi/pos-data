@@ -1635,7 +1635,7 @@
       "brand_id": null,
       "buy_price": 32,
       "sell_price": 40,
-      "stock": 50,
+      "stock": 0,
       "min_stock": 10,
       "expiry_date": "",
       "unit": "كيلو",
