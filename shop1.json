@@ -4263,7 +4263,7 @@
       "brand_id": null,
       "buy_price": 102,
       "sell_price": 105,
-      "stock": 11,
+      "stock": 0,
       "min_stock": 1,
       "expiry_date": "",
       "unit": "قطعة",
@@ -4272,7 +4272,8 @@
       "icon": "📦",
       "pos_type": "main",
       "id": 291,
-      "created_at": "2026-06-03T12:13:32.638Z"
+      "created_at": "2026-06-03T12:13:32.638Z",
+      "image": ""
     },
     {
       "name": "قشر صويا",
