@@ -3362,7 +3362,7 @@
       "brand_id": null,
       "buy_price": 41,
       "sell_price": 50,
-      "stock": 60,
+      "stock": 0,
       "min_stock": 10,
       "expiry_date": "",
       "unit": "كيلو",
