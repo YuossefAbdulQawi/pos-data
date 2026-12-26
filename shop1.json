@@ -1835,7 +1835,7 @@
       "brand_id": null,
       "buy_price": 95,
       "sell_price": 100,
-      "stock": 25,
+      "stock": 0,
       "min_stock": 2,
       "expiry_date": "",
       "unit": "كرتونة",
