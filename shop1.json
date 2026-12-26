@@ -1255,7 +1255,7 @@
       "department_id": 1,
       "sub_department_id": null,
       "brand_id": null,
-      "buy_price": 585,
+      "buy_price": 600,
       "sell_price": 600,
       "stock": 0,
       "min_stock": 2,
