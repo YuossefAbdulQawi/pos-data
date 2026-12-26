@@ -833,7 +833,7 @@
       "department_id": null,
       "buy_price": 35,
       "sell_price": 38,
-      "stock": 8,
+      "stock": 0,
       "min_stock": 10,
       "unit": "علبة",
       "icon": "📦",
@@ -843,7 +843,9 @@
       "sub_department_id": null,
       "brand_id": null,
       "id": 61,
-      "created_at": "2026-05-05T16:27:12.260Z"
+      "created_at": "2026-05-05T16:27:12.260Z",
+      "image": "",
+      "pos_type": "main"
     },
     {
       "name": "حلاوه طحنيه ملاذ ثمن",
