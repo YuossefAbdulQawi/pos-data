@@ -1853,7 +1853,7 @@
       "department_id": null,
       "buy_price": 18.2,
       "sell_price": 20,
-      "stock": 35,
+      "stock": 0,
       "min_stock": 5,
       "unit": "علبة",
       "icon": "📦",
