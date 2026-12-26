@@ -2662,25 +2662,6 @@
       "created_at": "2026-05-13T08:59:41.741Z"
     },
     {
-      "name": "سكر قطاعي",
-      "barcode": "",
-      "department_id": null,
-      "sub_department_id": null,
-      "brand_id": null,
-      "buy_price": 28.5,
-      "sell_price": 30,
-      "stock": 20,
-      "min_stock": 10,
-      "expiry_date": "",
-      "unit": "كيلو",
-      "weight": "",
-      "description": "",
-      "icon": "📦",
-      "id": 190,
-      "created_at": "2026-05-13T09:56:32.488Z",
-      "pos_type": "main"
-    },
-    {
       "name": "جبنه رودس",
       "barcode": "",
       "department_id": null,
