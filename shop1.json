@@ -85759,6 +85759,16 @@
       "remaining": 2910,
       "id": 1172,
       "created_at": "2027-01-01T17:15:42.054Z"
+    },
+    {
+      "customer_id": 62,
+      "total_amount": 200,
+      "down_payment": 0,
+      "description": "ا",
+      "date": "2027-01-02",
+      "remaining": 200,
+      "id": 1173,
+      "created_at": "2027-01-02T10:36:17.581Z"
     }
   ],
   "inst_payments": [
